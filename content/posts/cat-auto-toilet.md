@@ -5,7 +5,7 @@ date: 2026-04-25
 lastmod: 2026-11-12
 draft: false
 categories: ["便利グッズ"]
-tags: ["自動トイレ", "猫トイレ", "ズボラグッズ", "多頭飼い"]
+tags: ["自動トイレ", "猫トイレ", "多頭飼い"]
 description: "全自動猫トイレは本当に使える？口コミ・評価の高い3機種をスペック比較しました。ズボラ飼い主目線で、後悔しない選び方と自分に合う1台の見つけ方をまとめています。"
 cover:
   image: "/images/posts/cat-auto-toilet-thumb.png"

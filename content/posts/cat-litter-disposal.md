@@ -5,7 +5,7 @@ date: 2026-11-07
 lastmod: 2026-11-07
 draft: false
 categories: ["猫の豆知識"]
-tags: ["猫トイレ", "猫砂", "におい対策", "ズボラグッズ"]
+tags: ["猫トイレ", "猫砂", "ニオイ対策"]
 description: "猫砂の捨て方は、使っている砂の素材で変わります。鉱物系は燃やせないゴミになる地域が多く、収集日が月2回だとうんち入りの砂を2週間置くことになります。素材別の分別と、収集日まで置くときのにおい対策をまとめました。"
 cover:
   image: "/images/posts/cat-litter-disposal-thumb.jpg"

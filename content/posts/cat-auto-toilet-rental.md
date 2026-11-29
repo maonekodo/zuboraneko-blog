@@ -5,7 +5,7 @@ date: 2026-11-21
 lastmod: 2026-11-21
 draft: false
 categories: ["便利グッズ"]
-tags: ["自動トイレ", "猫トイレ", "ズボラグッズ"]
+tags: ["自動トイレ", "猫トイレ"]
 description: "全自動猫トイレは高いうえに、猫が使ってくれるかは置いてみないとわかりません。そこで調べたのがレンタルです。月額いくらで借りられるのか、何か月で自分のものになるのか、途中で返すといくらかかるのか。レンティオとGEXのレンタルプランを比べてまとめました。"
 cover:
   image: "/images/posts/cat-auto-toilet-rental-thumb.jpg"
