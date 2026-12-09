@@ -103,12 +103,26 @@ description: "「ズボラ猫暮らし。」の運営者プロフィール。猫
 
 👉 [ケガネコ記録](https://mao-cat.net/)
 
+愛猫代を配当でまかなう記録は、こちらに書いています。
+
+👉 [配当！マウントレーニアへの道](https://maoneko-haito.com/)
+
 ---
 
 ## 発信しているところ
 
+**ズボラ猫暮らし。**
 - X（旧Twitter）：[@zubora_neko](https://x.com/zubora_neko)
 - Instagram：[@zuboraneko_life](https://www.instagram.com/zuboraneko_life/)
+
+**ケガネコ記録**
+- X（旧Twitter）：[@maoneko005](https://x.com/maoneko005)
+- Instagram：[@maoneko05](https://www.instagram.com/maoneko05/)
+
+**配当！マウントレーニアへの道**
+- X（旧Twitter）：[@maoneko_haito](https://x.com/maoneko_haito)
+- Instagram：[@maoneko_haito](https://www.instagram.com/maoneko_haito/)
+- note：[レーニア週記](https://note.com/magic_dietes5599/m/md930db6f25c6)
 
 ---
 
